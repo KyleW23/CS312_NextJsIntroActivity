@@ -1,0 +1,33 @@
+.car-card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.cars-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+.car-card h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1rem;
+}
+
+.car-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #0070f3;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
